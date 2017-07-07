@@ -7,12 +7,13 @@ See the [event page](https://ti.to/wileylabs/2017-eprdctn-meetup) for more info 
 ## Topics
 
 * HTML production pipelines
-* ???
+* Publishing WG - who we are and what we want to be (Tzviya)
 
 ## Lighting Talk Proposals (~8 total)
 
 ##### Title TBD
-Nellie Mckesson, [@nelliemckesson](https://twitter.com/nelliemckesson)
+* Nellie Mckesson, [@nelliemckesson](https://twitter.com/nelliemckesson)
+* Dave Cramer
 
 Description TBD. Probably something about imagining a more usable PDF processing workflow.
 
